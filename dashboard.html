@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <h2 id="userName"></h2>
+  <div>
+    💎 <span id="userPoints"></span>
+    ⭐ Nivel <span id="userLevel"></span>
+    <button onclick="logout()">Salir</button>
+  </div>
+</header>
+
+<div class="progress-container">
+  <div class="progress-bar" id="progressBar"></div>
+</div>
+
+<section class="dashboard">
+  <a href="tienda.html" class="main-btn">🛒 Tienda</a>
+  <a href="ganar.html" class="main-btn">🎥 Ganar Puntos</a>
+  <button onclick="dailyReward()" class="main-btn">🎁 Recompensa Diaria</button>
+  <p id="rewardMsg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
